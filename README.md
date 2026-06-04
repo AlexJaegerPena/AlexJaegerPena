@@ -8,9 +8,6 @@ _Growing up between cultures taught me to see things from more than one angle an
 
 _I like working with people who care about the craft. Clean architecture, thoughtful UI, or just not cutting corners._
 
-_Currently deepening my CS foundations through Harvard's CS50, because I
-want to understand what's happening under the hood, not just ship features._
-
 _Native German and Spanish. Fluent in English. Based in Germany._
 
 
