@@ -39,6 +39,10 @@ _Native German and Spanish. Fluent in English. Based in Germany._
 
 ### Projects
 
+**[Flow90](https://bav-labs.github.io/flow90/)**<br>
+iOS deep work timer inspired by the natural 90-minute focus cycle.<br>
+`Swift UI` `MVVM` `ActivityKit` `WidgetKit` `Localization`
+
 **[Musea](https://github.com/AlexJaegerPena/ArtApp-GroupProject)**<br>
 Android app for browsing The Met Museum – group project, coming to the App Store soon.<br>
 `Kotlin` `Jetpack Compose` `Room`
