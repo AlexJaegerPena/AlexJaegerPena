@@ -1,19 +1,18 @@
-## Hi, I'm Alex 👋🏽
+## Hi, I'm Alex 👋
 
-_I build mobile apps for iOS and Android and I care a lot about getting
-the details right. Started by taking things apart to understand how they
-work. Still do._
+I enjoy building mobile apps in my spare time, mainly for iOS and Android. I'm particularly interested in the intersection of technology, design and user experience.
 
-_Growing up between cultures taught me to see things from more than one angle and that shapes how I build and how I collaborate._
+I've always been curious about how things work and enjoy learning by building things myself.
 
-_I like working with people who care about the craft. Clean architecture, thoughtful UI, or just not cutting corners._
+Growing up between different cultures has shaped the way I think and approach new ideas.
 
-_Native German and Spanish. Fluent in English. Based in Germany._
+Outside of coding, I enjoy music, sports and creative projects.
 
+Based in Germany · Native German and Spanish · Fluent in English
 
 ---
 
-### What I work with
+### Tech & tools
 
 ![Swift](https://img.shields.io/badge/Swift-1F2937?style=for-the-badge&logo=swift&logoColor=FA7343)
 ![Kotlin](https://img.shields.io/badge/Kotlin-1F2937?style=for-the-badge&logo=kotlin&logoColor=7F52FF)
@@ -33,46 +32,46 @@ _Native German and Spanish. Fluent in English. Based in Germany._
 ![Figma](https://img.shields.io/badge/Figma-1F2937?style=for-the-badge&logo=figma&logoColor=F24E1E)
 ![Affinity Designer](https://img.shields.io/badge/Affinity%20Designer-1F2937?style=for-the-badge&logo=affinitydesigner&logoColor=7E4DD2)
 
-  
 ---
 
+### Selected projects
 
-### Projects
+**[Flow90](https://bav-labs.github.io/flow90/)**  
+An iOS focus timer inspired by the 90-minute focus cycle, designed to make space for distraction-free work.
 
-**[Flow90](https://bav-labs.github.io/flow90/)**<br>
-iOS deep work timer inspired by the natural 90-minute focus cycle.<br>
-`Swift UI` `MVVM` `ActivityKit` `WidgetKit` `Localization`
+`SwiftUI` `MVVM` `ActivityKit` `WidgetKit` `Localization`
 
-**[Musea](https://github.com/AlexJaegerPena/ArtApp-GroupProject)**<br>
-Android app for browsing The Met Museum – group project, coming to the App Store soon.<br>
+**[Musea](https://github.com/AlexJaegerPena/ArtApp-GroupProject)**  
+An Android app for discovering art and exploring the collection of The Metropolitan Museum of Art. Built as a collaborative project.
+
 `Kotlin` `Jetpack Compose` `Room`
 
-**[Gaia Lab](https://github.com/AlexJaegerPena/GaiaLab)**<br>
-Android app for exploring environmental topics – clean architecture under the hood, playful and gamified on the surface.<br>
+**[Gaia Lab](https://github.com/AlexJaegerPena/GaiaLab)**  
+An Android app that makes learning about environmental topics a little more interactive through gamification.
+
 `Kotlin` `Jetpack Compose` `MVVM` `Firebase`
 
-**[Plantastic](https://github.com/AlexJaegerPena/Plantastic-PlantBuddy)**<br>
-iOS plant care app with watering reminders – my first real SwiftUI project, and the one that made me want to build more.<br>
+**[Plantastic](https://github.com/AlexJaegerPena/Plantastic-PlantBuddy)**  
+An iOS app for keeping track of plants and watering routines. My first SwiftUI project and the beginning of my interest in mobile development.
+
 `SwiftUI` `MVVM` `Firebase`
 
-**[Vaya Travel](https://github.com/AlexJaegerPena/Vaya-Case-Study)**<br>
-Travel app concept – UX research, prototyping, the full design process before a single line of code.<br>
+**[Vaya Travel](https://github.com/AlexJaegerPena/Vaya-Case-Study)**  
+A travel app concept exploring the design process from user research to interactive prototyping.
+
 `Figma` `UX Research` `Prototyping`
 
-**[Guardians RPG](https://github.com/AlexJaegerPena/RPG-Console-Game)**<br>
-Console RPG in Swift – built to get a feel for OOP and state management without the distraction of a UI.<br>
-`Swift` `OOP`
+**[Guardians RPG](https://github.com/AlexJaegerPena/RPG-Console-Game)**  
+A console-based role-playing game built in Swift to explore object-oriented programming and state management.
 
+`Swift` `OOP`
 
 ---
 
+### Find me elsewhere
 
-### Let's connect
-
-If you want to talk about mobile apps, UX, or working together - I'm around.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-C5F466?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alex-jäger-peña)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-C5F466?style=for-the-badge&logo=linkedin&logoColor=1F2937)](https://www.linkedin.com/in/alex-jäger-peña)
 &nbsp;
-[![Portfolio](https://img.shields.io/badge/See%20My%20Portfolio-C5F466?style=for-the-badge&logoColor=white)](https://www.appsbyalex.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-C5F466?style=for-the-badge&logoColor=1F2937)](https://www.appsbyalex.com)
 
 ![Views](https://komarev.com/ghpvc/?username=AlexJaegerPena&label=Views&color=1F2937&style=for-the-badge)
