@@ -2,9 +2,7 @@
 
 I enjoy building mobile apps in my spare time, mainly for iOS and Android. I'm particularly interested in the intersection of technology, design and user experience.
 
-I've always been curious about how things work and enjoy learning by building things myself.
-
-Growing up between different cultures has shaped the way I think and approach new ideas.
+Always been curious about how things work and enjoy learning by building things myself.
 
 Outside of coding, I enjoy music, sports and creative projects.
 
