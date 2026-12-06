@@ -1,12 +1,12 @@
 ## Hi, I'm Alex 👋
 
-I enjoy building mobile apps in my spare time, mainly for iOS and Android. I'm particularly interested in the intersection of technology, design and user experience.
+_I enjoy building mobile apps in my spare time, mainly for iOS and Android. I'm particularly interested in the intersection of technology, design and user experience._
 
-Always been curious about how things work and enjoy learning by building things myself.
+_Always been curious about how things work and enjoy learning by building things myself._
 
-Outside of coding, I enjoy music, sports and creative projects.
+_Outside of coding, I enjoy music, sports and creative projects._
 
-Based in Germany · Native German and Spanish · Fluent in English
+_Based in Germany · Native German and Spanish · Fluent in English_
 
 ---
 
