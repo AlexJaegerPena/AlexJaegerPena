@@ -38,7 +38,7 @@ _Based in Germany · Native German and Spanish · Fluent in English_
   <a href="https://bav-labs.github.io/flow90/">
     <img src="./assets/flow90.svg" width="48%" alt="Flow90">
   </a>
-  <a href="https://github.com/AlexJaegerPena/Musea">
+  <a href="https://bav-labs.github.io/musea/">
     <img src="./assets/musea.svg" width="48%" alt="Musea">
   </a>
 </p>
