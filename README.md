@@ -34,35 +34,33 @@ _Based in Germany · Native German and Spanish · Fluent in English_
 
 ### Selected projects
 
-**[Flow90](https://bav-labs.github.io/flow90/)**  
-An iOS focus timer inspired by the 90-minute focus cycle, designed to make space for distraction-free work.
+<p align="center">
+  <a href="https://bav-labs.github.io/flow90/">
+    <img src="./assets/flow90.svg" width="48%" alt="Flow90">
+  </a>
+  <a href="https://github.com/AlexJaegerPena/Musea">
+    <img src="./assets/musea.svg" width="48%" alt="Musea">
+  </a>
+</p>
 
-`SwiftUI` `MVVM` `ActivityKit` `WidgetKit` `Localization`
+<p align="center">
+  <a href="https://github.com/AlexJaegerPena/GaiaLab">
+    <img src="./assets/gaia-lab.svg" width="48%" alt="Gaia Lab">
+  </a>
+  <a href="https://github.com/AlexJaegerPena/Plantastic">
+    <img src="./assets/plantastic.svg" width="48%" alt="Plantastic">
+  </a>
+</p>
 
-**[Musea](https://github.com/AlexJaegerPena/ArtApp-GroupProject)**  
-An Android app for discovering art and exploring the collection of The Metropolitan Museum of Art. Built as a collaborative project.
+<p align="center">
+  <a href="https://github.com/AlexJaegerPena/Vaya-Case-Study">
+    <img src="./assets/vaya-travel.svg" width="48%" alt="Vaya Travel">
+  </a>
+  <a href="https://github.com/AlexJaegerPena/RPG-Console-Game">
+    <img src="./assets/guardians-rpg.svg" width="48%" alt="Guardians RPG">
+  </a>
+</p>
 
-`Kotlin` `Jetpack Compose` `Room`
-
-**[Gaia Lab](https://github.com/AlexJaegerPena/GaiaLab)**  
-An Android app that makes learning about environmental topics a little more interactive through gamification.
-
-`Kotlin` `Jetpack Compose` `MVVM` `Firebase`
-
-**[Plantastic](https://github.com/AlexJaegerPena/Plantastic-PlantBuddy)**  
-An iOS app for keeping track of plants and watering routines. My first SwiftUI project and the beginning of my interest in mobile development.
-
-`SwiftUI` `MVVM` `Firebase`
-
-**[Vaya Travel](https://github.com/AlexJaegerPena/Vaya-Case-Study)**  
-A travel app concept exploring the design process from user research to interactive prototyping.
-
-`Figma` `UX Research` `Prototyping`
-
-**[Guardians RPG](https://github.com/AlexJaegerPena/RPG-Console-Game)**  
-A console-based role-playing game built in Swift to explore object-oriented programming and state management.
-
-`Swift` `OOP`
 
 ---
 
