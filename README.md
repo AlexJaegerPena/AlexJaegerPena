@@ -35,27 +35,33 @@ _Based in Germany · Native German and Spanish · Fluent in English_
 ### Selected projects
 
 <p align="center">
-  <a href="https://bav-labs.github.io/flow90/">
-    <img src="./assets/flow90.svg" width="48%" alt="Flow90">
+  <a href="https://alexjaegerpena.github.io/cinesca/">
+    <img src="./assets/cinesca-readme-card.svg" width="48%" alt="Cinesca">
   </a>
-  <a href="https://bav-labs.github.io/musea/">
-    <img src="./assets/musea.svg" width="48%" alt="Musea">
+  <a href="https://bav-labs.github.io/flow90/">
+    <img src="./assets/flow90-readme-card.svg" width="48%" alt="Flow90">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/AlexJaegerPena/GaiaLab">
+   <a href="https://bav-labs.github.io/musea/">
+    <img src="./assets/musea.svg" width="48%" alt="Musea">
+  </a>
+   <a href="https://github.com/AlexJaegerPena/GaiaLab">
     <img src="./assets/gaia-lab.svg" width="48%" alt="Gaia Lab">
   </a>
+</p>
+
+<p align="center">
   <a href="https://github.com/AlexJaegerPena/Plantastic">
     <img src="./assets/plantastic.svg" width="48%" alt="Plantastic">
   </a>
-</p>
-
-<p align="center">
   <a href="https://github.com/AlexJaegerPena/Vaya-Case-Study">
     <img src="./assets/vaya-travel.svg" width="48%" alt="Vaya Travel">
   </a>
+</p>
+
+<p align="center">
   <a href="https://github.com/AlexJaegerPena/RPG-Console-Game">
     <img src="./assets/guardians-rpg.svg" width="48%" alt="Guardians RPG">
   </a>
