@@ -45,7 +45,7 @@ _Based in Germany · Native German and Spanish · Fluent in English_
 
 <p align="center">
    <a href="https://bav-labs.github.io/musea/">
-    <img src="./assets/musea.svg" width="48%" alt="Musea">
+    <img src="./assets/musea-readme-card.svg" width="48%" alt="Musea">
   </a>
    <a href="https://github.com/AlexJaegerPena/GaiaLab">
     <img src="./assets/gaia-lab.svg" width="48%" alt="Gaia Lab">
