@@ -36,7 +36,7 @@ _Based in Germany · Native German and Spanish · Fluent in English_
 
 <p align="center">
   <a href="https://alexjaegerpena.github.io/cinesca/">
-    <img src="./assets/cinesca-readme-card.svg" width="48%" alt="Cinesca">
+    <img src="./assets/cinesca-readme-card.svg?v=2" width="48%" alt="Cinesca">
   </a>
   <a href="https://bav-labs.github.io/flow90/">
     <img src="./assets/flow90-readme-card.svg" width="48%" alt="Flow90">
