@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="150" viewBox="0 0 480 150" role="img" aria-labelledby="title description">
   <title id="title">Cinesca</title>
-  <desc id="description">Scan a title and see where to watch. SwiftUI, Vision, and TMDB.</desc>
+  <desc id="description">Less searching, more watching. SwiftUI, Vision, and TMDB.</desc>
   <defs>
     <clipPath id="icon-corners">
       <rect x="23" y="22" width="42" height="42" rx="11"/>
@@ -11,7 +11,7 @@
   <rect x="23.5" y="22.5" width="41" height="41" rx="10.5" fill="none" stroke="#4b3734"/>
   <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
     <text x="80" y="51" fill="#f0f3f6" font-size="25" font-weight="700">Cinesca</text>
-    <text x="24" y="91" fill="#d1d7e0" font-size="16" font-weight="500">Scan a title and see where to watch.</text>
+    <text x="24" y="91" fill="#d1d7e0" font-size="16" font-weight="500">Less searching, more watching</text>
     <text x="24" y="122" fill="#9da7b3" font-size="14">SwiftUI · Vision · TMDB</text>
   </g>
   <path d="M438 44.5 450.5 32m-10.5 0h10.5v10.5" fill="none" stroke="#9da7b3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
