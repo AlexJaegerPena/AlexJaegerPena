@@ -4,10 +4,6 @@ _I enjoy building mobile apps in my spare time, mainly for iOS and Android. I'm 
 
 _Always been curious about how things work and enjoy learning by building things myself._
 
-_Outside of coding, I enjoy music, sports and creative projects._
-
-_Based in Germany · Native German and Spanish · Fluent in English_
-
 ---
 
 ### Tech & tools
